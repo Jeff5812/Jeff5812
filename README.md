@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jeff5812.github.io"><img src="./assets/hero.svg" width="100%" alt="C-01, a small robot drawn after my profile picture, waves and says hi next to: Ifiok Columba, software and AI automation engineer. Web apps, AI agents, n8n workflows and CI/CD. Nigeria. Open to remote roles and freelance."></a>
+  <img src="./assets/hero.svg" width="100%" alt="A chibi of me (spiky silver hair, round goggles, orange zip-up jacket) rides a hover board, waves and says hi next to: Ifiok Columba, software and AI automation engineer. Web apps, AI agents, n8n workflows and CI/CD. Nigeria. Open to remote roles and freelance.">
 </p>
 
 <p align="center">
