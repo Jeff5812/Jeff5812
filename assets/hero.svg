@@ -1,49 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-labelledby="title desc">
   <title id="title">Ifiok Columba, software and AI automation engineer</title>
-  <desc id="desc">C-01, a small hovering robot with dove-wing fins, waves next to the name Ifiok Columba.</desc>
+  <desc id="desc">C-01, a small hovering robot with spiky silver hair, round goggles and a red zip-up jacket, waves next to the name Ifiok Columba.</desc>
   <defs>
-    <linearGradient id="pearl" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.55" stop-color="#E2E8F0"/>
-      <stop offset="1" stop-color="#8B9AB0"/>
+      <stop offset="0.55" stop-color="#E4E7EB"/>
+      <stop offset="1" stop-color="#9BA1AB"/>
     </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EEF0F3"/>
+      <stop offset="1" stop-color="#7C828C"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF4A3D"/>
+      <stop offset="0.5" stop-color="#F01010"/>
+      <stop offset="1" stop-color="#9E0B07"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#3B3B44"/>
+      <stop offset="1" stop-color="#121216"/>
+    </radialGradient>
     <radialGradient id="sheen" cx="0.3" cy="0.25" r="0.6">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="visor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0B1220"/>
-      <stop offset="1" stop-color="#1E293B"/>
-    </linearGradient>
-    <linearGradient id="fin" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F8FAFC"/>
-      <stop offset="1" stop-color="#A78BFA"/>
-    </linearGradient>
     <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.28"/>
-      <stop offset="0.6" stop-color="#8B5CF6" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="0" stop-color="#F01010" stop-opacity="0.38"/>
+      <stop offset="0.55" stop-color="#D30606" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#D30606" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
     </pattern>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6"/>
-    </filter>
-    <clipPath id="card"><rect width="1000" height="360" rx="24"/></clipPath>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="card"><rect width="1000" height="360" rx="12"/></clipPath>
   </defs>
 
   <style>
-    .sans { font-family: "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif; }
-    .mono { font-family: Consolas, "SFMono-Regular", Menlo, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     #bot { animation: float 3.6s ease-in-out infinite; }
     #shadow { transform-box: fill-box; transform-origin: center; animation: shadow 3.6s ease-in-out infinite; }
     .eye { transform-box: fill-box; transform-origin: center; animation: blink 4.6s infinite; }
-    #tip, #core { animation: pulse 2.2s ease-in-out infinite; }
+    #led { animation: pulse 2.2s ease-in-out infinite; }
     #hand-r { transform-box: fill-box; transform-origin: 50% 90%; animation: wave 5.2s ease-in-out infinite; }
     #flame { transform-box: fill-box; transform-origin: 50% 0%; animation: flame 0.4s ease-in-out infinite; }
     .line { opacity: 0; animation: type 0.5s ease-out forwards; }
@@ -52,7 +55,7 @@
     @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
     @keyframes shadow { 0%, 100% { transform: scale(1); opacity: 0.5; } 50% { transform: scale(0.78); opacity: 0.28; } }
     @keyframes blink { 0%, 91%, 100% { transform: scaleY(1); } 94% { transform: scaleY(0.12); } }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
     @keyframes wave { 0%, 55%, 100% { transform: rotate(0deg); } 65% { transform: rotate(-20deg); } 75% { transform: rotate(12deg); } 85% { transform: rotate(-14deg); } }
     @keyframes flame { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.62); } }
     @keyframes type { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
@@ -61,64 +64,72 @@
   </style>
 
   <g clip-path="url(#card)">
-    <rect width="1000" height="360" fill="#0A0E1A"/>
+    <rect width="1000" height="360" fill="#0D1117"/>
     <rect width="1000" height="360" fill="url(#grid)"/>
-    <circle cx="230" cy="190" r="190" fill="url(#aura)"/>
+    <circle cx="230" cy="185" r="200" fill="url(#aura)"/>
   </g>
-  <rect x="0.5" y="0.5" width="999" height="359" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="0.5" y="0.5" width="999" height="359" rx="12" fill="none" stroke="#30363D"/>
 
   <!-- C-01 -->
-  <ellipse id="shadow" cx="230" cy="322" rx="66" ry="10" fill="#000000"/>
+  <ellipse id="shadow" cx="230" cy="324" rx="66" ry="10" fill="#000000"/>
   <g id="bot">
-    <!-- hover jet -->
-    <ellipse id="flame" cx="230" cy="284" rx="13" ry="22" fill="#22D3EE" opacity="0.85" filter="url(#soft)"/>
-    <path d="M214 276 h32 l-5 9 h-22 z" fill="#334155"/>
+    <ellipse id="flame" cx="230" cy="290" rx="13" ry="22" fill="#FF5A36" opacity="0.85" filter="url(#soft)"/>
+    <path d="M214 280 h32 l-5 9 h-22 z" fill="#2B2B31"/>
 
-    <!-- body -->
-    <rect x="186" y="214" width="88" height="66" rx="30" fill="url(#pearl)"/>
-    <rect x="186" y="214" width="88" height="66" rx="30" fill="url(#sheen)"/>
-    <circle id="core" cx="230" cy="248" r="9" fill="#22D3EE" filter="url(#glow)"/>
-    <circle cx="230" cy="248" r="15" fill="none" stroke="#8B5CF6" stroke-opacity="0.6" stroke-width="2"/>
+    <!-- jacket -->
+    <rect x="184" y="212" width="92" height="72" rx="30" fill="url(#red)"/>
+    <rect x="184" y="212" width="92" height="72" rx="30" fill="url(#sheen)" opacity="0.45"/>
+    <rect x="194" y="204" width="72" height="24" rx="12" fill="#C80C07"/>
+    <rect x="198" y="206" width="64" height="6" rx="3" fill="#FF6A5C" opacity="0.55"/>
+    <path d="M230 206 V 282" stroke="#16161A" stroke-width="4" stroke-linecap="round"/>
+    <rect x="226.5" y="226" width="7" height="12" rx="2.5" fill="#D5D9DF"/>
 
     <!-- hands -->
-    <circle cx="166" cy="246" r="13" fill="url(#pearl)"/>
-    <g id="hand-r"><circle cx="294" cy="238" r="13" fill="url(#pearl)"/><circle cx="290" cy="234" r="5" fill="#FFFFFF" opacity="0.7"/></g>
+    <circle cx="164" cy="248" r="13" fill="url(#silver)"/>
+    <g id="hand-r"><circle cx="296" cy="240" r="13" fill="url(#silver)"/><circle cx="292" cy="236" r="5" fill="#FFFFFF" opacity="0.7"/></g>
 
-    <!-- dove-wing fins: two feathers each, swept back from the sides of the head -->
-    <path d="M156 176 C 128 176, 106 160, 96 134 C 116 146, 136 150, 156 148 Z" fill="url(#fin)" stroke="#8B5CF6" stroke-opacity="0.5"/>
-    <path d="M156 192 C 132 194, 114 184, 104 166 C 122 174, 140 176, 156 172 Z" fill="url(#fin)" stroke="#8B5CF6" stroke-opacity="0.5"/>
-    <path d="M304 176 C 332 176, 354 160, 364 134 C 344 146, 324 150, 304 148 Z" fill="url(#fin)" stroke="#8B5CF6" stroke-opacity="0.5"/>
-    <path d="M304 192 C 328 194, 346 184, 356 166 C 338 174, 320 176, 304 172 Z" fill="url(#fin)" stroke="#8B5CF6" stroke-opacity="0.5"/>
+    <!-- spiky hair -->
+    <g fill="url(#hair)" stroke="#6B717B" stroke-opacity="0.6" stroke-linejoin="round">
+      <path d="M166 128 Q 146 106 124 92 Q 156 96 186 112 Z"/>
+      <path d="M182 114 Q 168 86 158 56 Q 190 78 206 106 Z"/>
+      <path d="M200 108 Q 204 72 214 40 Q 228 74 232 104 Z"/>
+      <path d="M224 104 Q 248 76 272 48 Q 264 82 254 108 Z"/>
+      <path d="M250 108 Q 278 90 312 80 Q 294 102 278 118 Z"/>
+      <path d="M274 122 Q 306 112 338 116 Q 314 126 292 138 Z"/>
+    </g>
+    <circle id="led" cx="214" cy="44" r="4" fill="#FF3B30" filter="url(#glow)"/>
 
     <!-- head -->
-    <rect x="148" y="104" width="164" height="118" rx="40" fill="url(#pearl)"/>
+    <rect x="148" y="104" width="164" height="118" rx="40" fill="url(#silver)"/>
     <rect x="148" y="104" width="164" height="118" rx="40" fill="url(#sheen)"/>
     <rect x="148.5" y="104.5" width="163" height="117" rx="39.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.6"/>
+    <rect x="148" y="156" width="164" height="16" fill="#F01010"/>
 
-    <!-- visor -->
-    <rect x="166" y="124" width="128" height="78" rx="28" fill="url(#visor)"/>
-    <path d="M180 136 q 30 -10 70 -6" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="6" stroke-linecap="round" fill="none"/>
-    <rect class="eye" x="200" y="146" width="16" height="28" rx="8" fill="#22D3EE" filter="url(#glow)"/>
-    <rect class="eye" x="244" y="146" width="16" height="28" rx="8" fill="#22D3EE" filter="url(#glow)"/>
-    <path d="M221 184 q 9 8 18 0" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" fill="none"/>
-    <ellipse cx="190" cy="182" rx="8" ry="4" fill="#F472B6" opacity="0.4"/>
-    <ellipse cx="270" cy="182" rx="8" ry="4" fill="#F472B6" opacity="0.4"/>
+    <!-- goggles -->
+    <rect x="224" y="160" width="12" height="10" rx="3" fill="#2B2B31"/>
+    <circle cx="196" cy="166" r="30" fill="url(#lens)" stroke="#2B2B31" stroke-width="8"/>
+    <circle cx="264" cy="166" r="30" fill="url(#lens)" stroke="#2B2B31" stroke-width="8"/>
+    <rect class="eye" x="189" y="154" width="14" height="24" rx="7" fill="#FFFFFF" filter="url(#glow)"/>
+    <rect class="eye" x="257" y="154" width="14" height="24" rx="7" fill="#FFFFFF" filter="url(#glow)"/>
+    <path d="M178 152 a 22 22 0 0 1 18 -10" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M246 152 a 22 22 0 0 1 18 -10" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" fill="none"/>
 
-    <!-- antenna -->
-    <path d="M230 104 V 80" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
-    <circle id="tip" cx="230" cy="74" r="8" fill="#22D3EE" filter="url(#glow)"/>
+    <!-- face -->
+    <path d="M221 204 q 9 7 18 0" stroke="#2B2B31" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <ellipse cx="172" cy="204" rx="9" ry="4.5" fill="#FF4D4D" opacity="0.35"/>
+    <ellipse cx="288" cy="204" rx="9" ry="4.5" fill="#FF4D4D" opacity="0.35"/>
   </g>
-  <text x="230" y="350" text-anchor="middle" class="mono" font-size="12" fill="#64748B" letter-spacing="2">C-01 · BUILD COMPANION</text>
+  <text x="230" y="352" text-anchor="middle" class="mono" font-size="12" fill="#7D8590" letter-spacing="2">C-01 · CLICK TO PLAY</text>
 
   <!-- text -->
-  <text x="440" y="84" class="mono" font-size="15" fill="#22D3EE" letter-spacing="1">// unit online · building from 2078</text>
-  <text x="438" y="146" class="sans" font-size="54" font-weight="700" fill="#F8FAFC">Ifiok Columba</text>
-  <text x="440" y="186" class="sans" font-size="23" fill="#94A3B8">Software &amp; AI automation engineer</text>
+  <text x="440" y="84" class="mono" font-size="15" fill="#FF5A4F" letter-spacing="1">// unit online · building from 2078</text>
+  <text x="438" y="146" class="sans" font-size="54" font-weight="600" fill="#E6EDF3">Ifiok Columba</text>
+  <text x="440" y="186" class="sans" font-size="23" fill="#7D8590">Software &amp; AI automation engineer</text>
 
   <g class="mono" font-size="16">
-    <text class="line l1" x="440" y="236" fill="#CBD5E1"><tspan fill="#8B5CF6">&gt;</tspan> web apps · AI agents · n8n workflows · CI/CD</text>
-    <text class="line l2" x="440" y="264" fill="#CBD5E1"><tspan fill="#8B5CF6">&gt;</tspan> rule #1: the model suggests, the code decides</text>
-    <text class="line l3" x="440" y="292" fill="#CBD5E1"><tspan fill="#8B5CF6">&gt;</tspan> Nigeria · WAT (UTC+1)</text>
-    <text class="line l4" x="440" y="320" fill="#CBD5E1"><tspan fill="#8B5CF6">&gt;</tspan> status: <tspan fill="#34D399">open to remote roles &amp; freelance</tspan><tspan id="cursor" fill="#22D3EE"> ▍</tspan></text>
+    <text class="line l1" x="440" y="236" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> web apps · AI agents · n8n workflows · CI/CD</text>
+    <text class="line l2" x="440" y="264" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> rule #1: the model suggests, the code decides</text>
+    <text class="line l3" x="440" y="292" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> Nigeria · WAT (UTC+1)</text>
+    <text class="line l4" x="440" y="320" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> status: <tspan fill="#3FB950">open to remote roles &amp; freelance</tspan><tspan id="cursor" fill="#F01010"> ▍</tspan></text>
   </g>
 </svg>

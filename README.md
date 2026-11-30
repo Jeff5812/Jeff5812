@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="C-01, a small hovering robot with dove-wing fins, next to: Ifiok Columba, software and AI automation engineer. Web apps, AI agents, n8n workflows and CI/CD. Nigeria, WAT. Open to remote roles and freelance.">
+  <a href="https://jeff5812.github.io"><img src="./assets/hero.svg" width="100%" alt="C-01, a small hovering robot with spiky silver hair, round goggles and a red zip-up jacket, next to: Ifiok Columba, software and AI automation engineer. Web apps, AI agents, n8n workflows and CI/CD. Nigeria, WAT. Open to remote roles and freelance. Click to play with C-01."></a>
 </p>
 
 <p align="center">
@@ -46,4 +46,4 @@ ship       Docker · GitHub Actions · AWS · Azure · Vercel · Cloudflare
 - Nigeria · WAT (UTC+1)
 - Now: posting on LinkedIn every day with my own autoposter
 
-<sub>C-01, my build companion, is hand-drawn SVG. Give it a second; it waves.</sub>
+<sub>C-01 is my build companion, drawn in SVG after my profile picture. <a href="https://jeff5812.github.io">Play with it</a>: it watches your cursor, rolls, blushes and naps.</sub>
