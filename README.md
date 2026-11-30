@@ -1,49 +1,39 @@
 <p align="center">
-  <a href="https://jeff5812.github.io"><img src="./assets/hero.svg" width="100%" alt="C-01, a small hovering robot with spiky silver hair, round goggles and a red zip-up jacket, next to: Ifiok Columba, software and AI automation engineer. Web apps, AI agents, n8n workflows and CI/CD. Nigeria, WAT. Open to remote roles and freelance. Click to play with C-01."></a>
+  <a href="https://jeff5812.github.io"><img src="./assets/hero.svg" width="100%" alt="C-01, a small robot drawn after my profile picture, waves and says hi next to: Ifiok Columba, software and AI automation engineer. Web apps, AI agents, n8n workflows and CI/CD. Nigeria. Open to remote roles and freelance."></a>
 </p>
 
 <p align="center">
-  <a href="https://ifiok-portfolio.vercel.app"><b>Portfolio</b></a> ·
-  <a href="https://x.com/rust_automates">X</a> ·
-  <a href="https://www.upwork.com/freelancers/~01c94dc22db54d989f">Upwork</a> ·
-  <a href="mailto:wizicolumba@gmail.com">Email</a>
+  <a href="https://ifiok-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" height="36" alt="Portfolio"></a>&nbsp;
+  <a href="https://x.com/rust_automates"><img src="./assets/btn-x.svg" height="36" alt="X: @rust_automates"></a>&nbsp;
+  <a href="https://www.upwork.com/freelancers/~01c94dc22db54d989f"><img src="./assets/btn-upwork.svg" height="36" alt="Upwork"></a>&nbsp;
+  <a href="mailto:wizicolumba@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email"></a>
 </p>
 
-### `> whoami`
+<br>
 
-I build web apps, AI agents and n8n workflows for real businesses, and the pipelines that ship them.
-One rule runs through all of it: **the model suggests, the code decides.** In my agents the database
-decides what's allowed, code routes the unclear cases to a person, and the bot says so when it doesn't know.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-builds.svg">
+  <img src="./assets/h-builds-light.svg" width="100%" alt="Selected builds">
+</picture>
 
-### `> ls ./shipped`
+<p align="center">
+  <a href="https://chatreceipt.vercel.app"><img src="./assets/card-chat-receipt.svg" width="49%" alt="Chat Receipt: turns WhatsApp deal screenshots into a record of what was agreed, paid and still owed. Next.js, FastAPI, PostgreSQL, Gemini."></a>
+  <a href="https://mayor-edits.vercel.app"><img src="./assets/card-mayor-edits.svg" width="49%" alt="Mayor Edits: cinematic site for a video studio; the back office uploads films and writes their subtitles. Next.js, Supabase, Cloudflare R2, Workers AI."></a>
+  <a href="https://github.com/Jeff5812/ifiok-automation-demos/tree/main/meridian-scheduling-agent"><img src="./assets/card-meridian.svg" width="49%" alt="Meridian Scheduling Agent: an AI receptionist on Telegram that books and reschedules; the database decides what's allowed. n8n, MCP, Gemini, PostgreSQL."></a>
+  <a href="https://github.com/Jeff5812/ifiok-automation-demos/tree/main/loan-collection-system"><img src="./assets/card-loan-router.svg" width="49%" alt="Loan Collections Router: an AI reads each overdue account, code decides where it goes, a person gets the unclear ones. n8n, Gemini, PostgreSQL, WhatsApp."></a>
+  <a href="https://github.com/Jeff5812/Formflow"><img src="./assets/card-formflow.svg" width="49%" alt="Formflow: three-tier form builder shipped by CI/CD to AWS, with versioned images and a tested rollback. React, FastAPI, Docker, GitHub Actions."></a>
+  <a href="https://github.com/Onifaith22/QuickTill"><img src="./assets/card-quicktill.svg" width="49%" alt="QuickTill: point-of-sale app; I built its CI workflow and the blue-green deployment pipeline on Azure. GitHub Actions, Docker, Azure."></a>
+</p>
 
-| Build | What it does | Stack |
-| --- | --- | --- |
-| [Chat Receipt](https://chatreceipt.vercel.app) · [code](https://github.com/Jeff5812/chatreceipt) | Turns screenshots of a WhatsApp deal into a record of what was agreed, paid and still owed | Next.js · FastAPI · PostgreSQL · Gemini · Claude |
-| [Mayor Edits](https://mayor-edits.vercel.app) · [code](https://github.com/Jeff5812/mayor-edits) | Cinematic site for a video studio; the back office uploads films to Cloudflare R2 and writes their subtitles | Next.js · Supabase · Cloudflare · Workers AI |
-| [Meridian Scheduling Agent](https://github.com/Jeff5812/ifiok-automation-demos/tree/main/meridian-scheduling-agent) | AI receptionist on Telegram that books, reschedules and cancels, with the database deciding what's allowed | n8n · MCP · Gemini · PostgreSQL |
-| [Loan Collections Router](https://github.com/Jeff5812/ifiok-automation-demos/tree/main/loan-collection-system) | An AI reads each overdue account, code decides where it goes, and a person gets the unclear ones | n8n · Gemini · PostgreSQL · WhatsApp |
-| [Lab Results Follow-Up](https://github.com/Jeff5812/ifiok-automation-demos/tree/main/clinic-lab-escalation-system) | Makes sure lab results reach patients, with timed reminders and a health worker stepping in | n8n · PostgreSQL · Webhooks |
-| [Stripe Docs Support Bot](https://github.com/Jeff5812/ifiok-automation-demos/tree/main/stripe-docs-support-bot) | Answers Stripe integration questions from Stripe's own docs, and says plainly when it doesn't know | n8n · Gemini · Supabase · Telegram |
-| [Formflow](https://github.com/Jeff5812/Formflow) | Three-tier form builder shipped to AWS EC2 with versioned images and a tested rollback | React · FastAPI · PostgreSQL · Docker · GitHub Actions |
-| [QuickTill](https://github.com/Onifaith22/QuickTill) | Team capstone point-of-sale app; my part is the CI workflow and the blue-green deployment pipeline | GitHub Actions · Docker · Azure |
-| [linkedin-autoposter](https://github.com/Jeff5812/linkedin-autoposter) | Writes a LinkedIn post a day in my voice; nothing goes out until I click Post | Node.js · Claude · PowerShell |
+<p align="center">
+  <sub>More: <a href="https://github.com/Jeff5812/ifiok-automation-demos">n8n workflows</a> · <a href="https://github.com/Jeff5812/linkedin-autoposter">linkedin-autoposter</a> · <a href="https://github.com/Jeff5812?tab=repositories">all repositories</a></sub>
+</p>
 
-More workflows in [ifiok-automation-demos](https://github.com/Jeff5812/ifiok-automation-demos).
+<br>
 
-### `> cat stack.txt`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack.svg">
+  <img src="./assets/h-stack-light.svg" width="100%" alt="Stack">
+</picture>
 
-```text
-build      TypeScript · Next.js · React · Python · FastAPI
-data       PostgreSQL · Supabase
-automate   n8n · MCP · Gemini · Claude
-ship       Docker · GitHub Actions · AWS · Azure · Vercel · Cloudflare
-```
-
-### `> status`
-
-- Open to remote roles and freelance projects
-- Nigeria · WAT (UTC+1)
-- Now: posting on LinkedIn every day with my own autoposter
-
-<sub>C-01 is my build companion, drawn in SVG after my profile picture. <a href="https://jeff5812.github.io">Play with it</a>: it watches your cursor, rolls, blushes and naps.</sub>
+<img src="./assets/stack.svg" width="100%" alt="Stack. Build: TypeScript, Next.js, React, Python, FastAPI. Data: PostgreSQL, Supabase. Automate: n8n, MCP, Gemini, Claude. Ship: Docker, GitHub Actions, AWS, Azure, Vercel, Cloudflare.">

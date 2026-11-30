@@ -1,135 +1,177 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-labelledby="title desc">
-  <title id="title">Ifiok Columba, software and AI automation engineer</title>
-  <desc id="desc">C-01, a small hovering robot with spiky silver hair, round goggles and a red zip-up jacket, waves next to the name Ifiok Columba.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Ifiok Columba, software and AI automation engineer</title>
+  <desc id="d">C-01, a small hovering robot drawn after Ifiok's profile picture (spiky silver hair, round goggles, red zip-up jacket), waves, looks around, hops, zips its jacket and blushes while speech bubbles say hello.</desc>
   <defs>
-    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.55" stop-color="#E4E7EB"/>
-      <stop offset="1" stop-color="#9BA1AB"/>
-    </linearGradient>
-    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#EEF0F3"/>
-      <stop offset="1" stop-color="#7C828C"/>
-    </linearGradient>
-    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FF4A3D"/>
-      <stop offset="0.5" stop-color="#F01010"/>
-      <stop offset="1" stop-color="#9E0B07"/>
-    </linearGradient>
-    <radialGradient id="lens" cx="0.4" cy="0.35" r="0.7">
-      <stop offset="0" stop-color="#3B3B44"/>
-      <stop offset="1" stop-color="#121216"/>
-    </radialGradient>
-    <radialGradient id="sheen" cx="0.3" cy="0.25" r="0.6">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#F01010" stop-opacity="0.38"/>
-      <stop offset="0.55" stop-color="#D30606" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#D30606" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
-    </pattern>
-    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#E4E7EB"/><stop offset="1" stop-color="#9BA1AB"/></linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF0F3"/><stop offset="1" stop-color="#7C828C"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF4A3D"/><stop offset="0.5" stop-color="#F01010"/><stop offset="1" stop-color="#9E0B07"/></linearGradient>
+    <radialGradient id="lens" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#3B3B44"/><stop offset="1" stop-color="#121216"/></radialGradient>
+    <radialGradient id="sheen" cx="0.3" cy="0.25" r="0.6"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F01010" stop-opacity="0.36"/><stop offset="0.55" stop-color="#D30606" stop-opacity="0.1"/><stop offset="1" stop-color="#D30606" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/></pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
     <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
-    <clipPath id="card"><rect width="1000" height="360" rx="12"/></clipPath>
+    <clipPath id="card"><rect width="1000" height="400" rx="12"/></clipPath>
   </defs>
-
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
-    #bot { animation: float 3.6s ease-in-out infinite; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; }
+    .loop { animation-duration: 24s; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+    #float { animation: float 3.6s ease-in-out infinite; }
     #shadow { transform-box: fill-box; transform-origin: center; animation: shadow 3.6s ease-in-out infinite; }
-    .eye { transform-box: fill-box; transform-origin: center; animation: blink 4.6s infinite; }
-    #led { animation: pulse 2.2s ease-in-out infinite; }
-    #hand-r { transform-box: fill-box; transform-origin: 50% 90%; animation: wave 5.2s ease-in-out infinite; }
+    #act { transform-box: fill-box; transform-origin: 50% 100%; animation: hop 24s linear infinite; }
+    #head { transform-box: fill-box; transform-origin: 50% 75%; animation: tilt 24s ease-in-out infinite; }
+    .eye-move { animation: look 24s ease-in-out infinite; }
+    .eye-open { transform-box: fill-box; transform-origin: center; animation: blink 4.6s infinite, open 24s step-end infinite; }
+    .eye-happy { opacity: 0; animation: happy 24s step-end infinite; }
+    #hand-r { transform-box: fill-box; transform-origin: 50% 100%; animation: wave 24s ease-in-out infinite; }
+    #zip { animation: zip 24s ease-in-out infinite; }
+    .blush { animation: blush 24s ease-in-out infinite; }
+    .heart { opacity: 0; transform-box: fill-box; transform-origin: center; animation-duration: 24s; animation-iteration-count: infinite; animation-timing-function: ease-out; }
+    .say { opacity: 0; animation-duration: 24s; animation-iteration-count: infinite; animation-timing-function: ease-out; }
+    .typ { transform-box: fill-box; transform-origin: 0 50%; animation-duration: 24s; animation-iteration-count: infinite; animation-timing-function: linear; }
     #flame { transform-box: fill-box; transform-origin: 50% 0%; animation: flame 0.4s ease-in-out infinite; }
-    .line { opacity: 0; animation: type 0.5s ease-out forwards; }
-    .l1 { animation-delay: 0.4s; } .l2 { animation-delay: 1.0s; } .l3 { animation-delay: 1.6s; } .l4 { animation-delay: 2.2s; }
+    #led { animation: pulse 2.2s ease-in-out infinite; }
+    .line { opacity: 0; animation: typein 0.5s ease-out forwards; }
+    .l1 { animation-delay: 0.4s; } .l2 { animation-delay: 1.0s; } .l3 { animation-delay: 1.6s; }
     #cursor { animation: cursor 1s step-end infinite; }
     @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
     @keyframes shadow { 0%, 100% { transform: scale(1); opacity: 0.5; } 50% { transform: scale(0.78); opacity: 0.28; } }
     @keyframes blink { 0%, 91%, 100% { transform: scaleY(1); } 94% { transform: scaleY(0.12); } }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
-    @keyframes wave { 0%, 55%, 100% { transform: rotate(0deg); } 65% { transform: rotate(-20deg); } 75% { transform: rotate(12deg); } 85% { transform: rotate(-14deg); } }
     @keyframes flame { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.62); } }
-    @keyframes type { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes typein { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
     @keyframes cursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .line { opacity: 1; } }
+    @keyframes wave { 0% { transform: translate(0, 0) rotate(0deg) } 5% { transform: translate(0, 0) rotate(0deg) } 6.667% { transform: translate(40px, -66px) rotate(-8deg) } 7.917% { transform: translate(40px, -66px) rotate(32deg) } 9.167% { transform: translate(40px, -66px) rotate(-30deg) } 10.417% { transform: translate(40px, -66px) rotate(32deg) } 11.667% { transform: translate(40px, -66px) rotate(-30deg) } 12.917% { transform: translate(40px, -66px) rotate(22deg) } 14.167% { transform: translate(40px, -66px) rotate(0deg) } 16.25% { transform: translate(0, 0) rotate(0deg) } 83.333% { transform: translate(0, 0) rotate(0deg) } 85% { transform: translate(40px, -66px) rotate(-6deg) } 86.25% { transform: translate(40px, -66px) rotate(30deg) } 87.5% { transform: translate(40px, -66px) rotate(-28deg) } 88.75% { transform: translate(40px, -66px) rotate(14deg) } 90% { transform: translate(40px, -66px) rotate(0deg) } 92.083% { transform: translate(0, 0) rotate(0deg) } 100% { transform: translate(0, 0) rotate(0deg) } }
+    @keyframes look { 0% { transform: translate(0, 0) } 2.5% { transform: translate(-7px, 1px) } 5.417% { transform: translate(-7px, 1px) } 6.667% { transform: translate(0, 0) } 20% { transform: translate(0, 0) } 21.667% { transform: translate(8px, -4px) } 34.167% { transform: translate(8px, -4px) } 35.833% { transform: translate(0, 0) } 52.5% { transform: translate(0, 0) } 54.167% { transform: translate(0, 7px) } 60.833% { transform: translate(0, 7px) } 62.5% { transform: translate(0, 0) } 70.833% { transform: translate(0, 0) } 72.5% { transform: translate(-6px, -6px) } 78.333% { transform: translate(-6px, -6px) } 80% { transform: translate(6px, -6px) } 94.167% { transform: translate(6px, -6px) } 95.833% { transform: translate(0, 0) } 100% { transform: translate(0, 0) } }
+    @keyframes tilt { 0% { transform: rotate(0deg) } 2.5% { transform: rotate(-3deg) } 5.417% { transform: rotate(-3deg) } 6.667% { transform: rotate(0deg) } 20% { transform: rotate(0deg) } 21.667% { transform: rotate(4deg) } 34.167% { transform: rotate(4deg) } 35.833% { transform: rotate(0deg) } 70.833% { transform: rotate(0deg) } 72.5% { transform: rotate(-3deg) } 78.333% { transform: rotate(-3deg) } 80% { transform: rotate(3deg) } 94.167% { transform: rotate(3deg) } 95.833% { transform: rotate(0deg) } 100% { transform: rotate(0deg) } }
+    @keyframes hop { 0% { transform: translate(0, 0) scale(1, 1) } 38.333% { transform: translate(0, 0) scale(1, 1) } 38.958% { transform: translate(0, 4px) scale(1.07, 0.93) } 40.208% { transform: translate(0, -38px) scale(0.96, 1.04) } 41.458% { transform: translate(0, 0) scale(1.05, 0.95) } 42.083% { transform: translate(0, 0) scale(1, 1) } 42.917% { transform: translate(0, -12px) scale(1, 1) } 43.75% { transform: translate(0, 0) scale(1, 1) } 100% { transform: translate(0, 0) scale(1, 1) } }
+    @keyframes open { 0% { opacity: 1 } 37.917% { opacity: 1 } 38.333% { opacity: 0 } 47.5% { opacity: 0 } 47.917% { opacity: 1 } 65.417% { opacity: 1 } 65.833% { opacity: 0 } 76.667% { opacity: 0 } 77.083% { opacity: 1 } 100% { opacity: 1 } }
+    @keyframes happy { 0% { opacity: 0 } 37.917% { opacity: 0 } 38.333% { opacity: 1 } 47.5% { opacity: 1 } 47.917% { opacity: 0 } 65.417% { opacity: 0 } 65.833% { opacity: 1 } 76.667% { opacity: 1 } 77.083% { opacity: 0 } 100% { opacity: 0 } }
+    @keyframes zip { 0% { transform: translateY(0) } 53.333% { transform: translateY(0) } 55.833% { transform: translateY(-22px) } 59.167% { transform: translateY(-22px) } 61.25% { transform: translateY(0) } 100% { transform: translateY(0) } }
+    @keyframes blush { 0% { opacity: 0.35 } 65.833% { opacity: 0.35 } 67.083% { opacity: 0.9 } 75.833% { opacity: 0.9 } 77.083% { opacity: 0.35 } 100% { opacity: 0.35 } }
+    @keyframes heart0 { 0% { opacity: 0; transform: translate(0, 0) scale(0.6) } 66.667% { opacity: 0; transform: translate(0, 0) scale(0.6) } 67.5% { opacity: 1; transform: translate(0, -8px) scale(1) } 73.333% { opacity: 0; transform: translate(10px, -46px) scale(1.15) } 73.75% { opacity: 0; transform: translate(0, 0) scale(0.6) } 100% { opacity: 0; transform: translate(0, 0) scale(0.6) } }
+    @keyframes heart1 { 0% { opacity: 0; transform: translate(0, 0) scale(0.6) } 68.75% { opacity: 0; transform: translate(0, 0) scale(0.6) } 69.583% { opacity: 1; transform: translate(0, -8px) scale(1) } 75.417% { opacity: 0; transform: translate(-8px, -46px) scale(1.15) } 75.833% { opacity: 0; transform: translate(0, 0) scale(0.6) } 100% { opacity: 0; transform: translate(0, 0) scale(0.6) } }
+    @keyframes heart2 { 0% { opacity: 0; transform: translate(0, 0) scale(0.6) } 70.833% { opacity: 0; transform: translate(0, 0) scale(0.6) } 71.667% { opacity: 1; transform: translate(0, -8px) scale(1) } 77.5% { opacity: 0; transform: translate(14px, -46px) scale(1.15) } 77.917% { opacity: 0; transform: translate(0, 0) scale(0.6) } 100% { opacity: 0; transform: translate(0, 0) scale(0.6) } }
+    @keyframes say0 { 0% { opacity: 0; transform: translateY(6px) } 5% { opacity: 0; transform: translateY(6px) } 6.042% { opacity: 1; transform: translateY(0) } 18.125% { opacity: 1; transform: translateY(0) } 19.167% { opacity: 0; transform: translateY(-4px) } 100% { opacity: 0; transform: translateY(6px) } } @keyframes type0 { 0% { transform: scaleX(1) } 5% { transform: scaleX(0); animation-timing-function: steps(38, end) } 9.75% { transform: scaleX(1) } 100% { transform: scaleX(1) } }
+    @keyframes say1 { 0% { opacity: 0; transform: translateY(6px) } 20.833% { opacity: 0; transform: translateY(6px) } 21.875% { opacity: 1; transform: translateY(0) } 34.792% { opacity: 1; transform: translateY(0) } 35.833% { opacity: 0; transform: translateY(-4px) } 100% { opacity: 0; transform: translateY(6px) } } @keyframes type1 { 0% { transform: scaleX(1) } 20.833% { transform: scaleX(0); animation-timing-function: steps(38, end) } 25.583% { transform: scaleX(1) } 100% { transform: scaleX(1) } }
+    @keyframes say2 { 0% { opacity: 0; transform: translateY(6px) } 37.5% { opacity: 0; transform: translateY(6px) } 38.542% { opacity: 1; transform: translateY(0) } 48.958% { opacity: 1; transform: translateY(0) } 50% { opacity: 0; transform: translateY(-4px) } 100% { opacity: 0; transform: translateY(6px) } } @keyframes type2 { 0% { transform: scaleX(1) } 37.5% { transform: scaleX(0); animation-timing-function: steps(27, end) } 40.875% { transform: scaleX(1) } 100% { transform: scaleX(1) } }
+    @keyframes say3 { 0% { opacity: 0; transform: translateY(6px) } 52.5% { opacity: 0; transform: translateY(6px) } 53.542% { opacity: 1; transform: translateY(0) } 62.292% { opacity: 1; transform: translateY(0) } 63.333% { opacity: 0; transform: translateY(-4px) } 100% { opacity: 0; transform: translateY(6px) } } @keyframes type3 { 0% { transform: scaleX(1) } 52.5% { transform: scaleX(0); animation-timing-function: steps(22, end) } 55.25% { transform: scaleX(1) } 100% { transform: scaleX(1) } }
+    @keyframes say4 { 0% { opacity: 0; transform: translateY(6px) } 65% { opacity: 0; transform: translateY(6px) } 66.042% { opacity: 1; transform: translateY(0) } 76.458% { opacity: 1; transform: translateY(0) } 77.5% { opacity: 0; transform: translateY(-4px) } 100% { opacity: 0; transform: translateY(6px) } } @keyframes type4 { 0% { transform: scaleX(1) } 65% { transform: scaleX(0); animation-timing-function: steps(26, end) } 68.25% { transform: scaleX(1) } 100% { transform: scaleX(1) } }
+    @keyframes say5 { 0% { opacity: 0; transform: translateY(6px) } 80% { opacity: 0; transform: translateY(6px) } 81.042% { opacity: 1; transform: translateY(0) } 95.625% { opacity: 1; transform: translateY(0) } 96.667% { opacity: 0; transform: translateY(-4px) } 100% { opacity: 0; transform: translateY(6px) } } @keyframes type5 { 0% { transform: scaleX(1) } 80% { transform: scaleX(0); animation-timing-function: steps(36, end) } 84.5% { transform: scaleX(1) } 100% { transform: scaleX(1) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .line { opacity: 1; } .say { opacity: 0; } }
   </style>
 
   <g clip-path="url(#card)">
-    <rect width="1000" height="360" fill="#0D1117"/>
-    <rect width="1000" height="360" fill="url(#grid)"/>
-    <circle cx="230" cy="185" r="200" fill="url(#aura)"/>
+    <rect width="1000" height="400" fill="#0D1117"/>
+    <rect width="1000" height="400" fill="url(#grid)"/>
+    <circle cx="230" cy="225" r="210" fill="url(#aura)"/>
   </g>
-  <rect x="0.5" y="0.5" width="999" height="359" rx="12" fill="none" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="999" height="399" rx="12" fill="none" stroke="#30363D"/>
 
-  <!-- C-01 -->
-  <ellipse id="shadow" cx="230" cy="324" rx="66" ry="10" fill="#000000"/>
-  <g id="bot">
-    <ellipse id="flame" cx="230" cy="290" rx="13" ry="22" fill="#FF5A36" opacity="0.85" filter="url(#soft)"/>
-    <path d="M214 280 h32 l-5 9 h-22 z" fill="#2B2B31"/>
-
-    <!-- jacket -->
-    <rect x="184" y="212" width="92" height="72" rx="30" fill="url(#red)"/>
-    <rect x="184" y="212" width="92" height="72" rx="30" fill="url(#sheen)" opacity="0.45"/>
-    <rect x="194" y="204" width="72" height="24" rx="12" fill="#C80C07"/>
-    <rect x="198" y="206" width="64" height="6" rx="3" fill="#FF6A5C" opacity="0.55"/>
-    <path d="M230 206 V 282" stroke="#16161A" stroke-width="4" stroke-linecap="round"/>
-    <rect x="226.5" y="226" width="7" height="12" rx="2.5" fill="#D5D9DF"/>
-
-    <!-- hands -->
-    <circle cx="164" cy="248" r="13" fill="url(#silver)"/>
-    <g id="hand-r"><circle cx="296" cy="240" r="13" fill="url(#silver)"/><circle cx="292" cy="236" r="5" fill="#FFFFFF" opacity="0.7"/></g>
-
-    <!-- spiky hair -->
-    <g fill="url(#hair)" stroke="#6B717B" stroke-opacity="0.6" stroke-linejoin="round">
-      <path d="M166 128 Q 146 106 124 92 Q 156 96 186 112 Z"/>
-      <path d="M182 114 Q 168 86 158 56 Q 190 78 206 106 Z"/>
-      <path d="M200 108 Q 204 72 214 40 Q 228 74 232 104 Z"/>
-      <path d="M224 104 Q 248 76 272 48 Q 264 82 254 108 Z"/>
-      <path d="M250 108 Q 278 90 312 80 Q 294 102 278 118 Z"/>
-      <path d="M274 122 Q 306 112 338 116 Q 314 126 292 138 Z"/>
-    </g>
-    <circle id="led" cx="214" cy="44" r="4" fill="#FF3B30" filter="url(#glow)"/>
-
-    <!-- head -->
-    <rect x="148" y="104" width="164" height="118" rx="40" fill="url(#silver)"/>
-    <rect x="148" y="104" width="164" height="118" rx="40" fill="url(#sheen)"/>
-    <rect x="148.5" y="104.5" width="163" height="117" rx="39.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.6"/>
-    <rect x="148" y="156" width="164" height="16" fill="#F01010"/>
-
-    <!-- goggles -->
-    <rect x="224" y="160" width="12" height="10" rx="3" fill="#2B2B31"/>
-    <circle cx="196" cy="166" r="30" fill="url(#lens)" stroke="#2B2B31" stroke-width="8"/>
-    <circle cx="264" cy="166" r="30" fill="url(#lens)" stroke="#2B2B31" stroke-width="8"/>
-    <rect class="eye" x="189" y="154" width="14" height="24" rx="7" fill="#FFFFFF" filter="url(#glow)"/>
-    <rect class="eye" x="257" y="154" width="14" height="24" rx="7" fill="#FFFFFF" filter="url(#glow)"/>
-    <path d="M178 152 a 22 22 0 0 1 18 -10" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <path d="M246 152 a 22 22 0 0 1 18 -10" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" fill="none"/>
-
-    <!-- face -->
-    <path d="M221 204 q 9 7 18 0" stroke="#2B2B31" stroke-width="3" stroke-linecap="round" fill="none"/>
-    <ellipse cx="172" cy="204" rx="9" ry="4.5" fill="#FF4D4D" opacity="0.35"/>
-    <ellipse cx="288" cy="204" rx="9" ry="4.5" fill="#FF4D4D" opacity="0.35"/>
+  <g transform="translate(0 40)">
+    <ellipse id="shadow" cx="230" cy="324" rx="66" ry="10" fill="#000000"/>
+    <g id="float"><g id="act">
+      <ellipse id="flame" cx="230" cy="290" rx="13" ry="22" fill="#FF5A36" opacity="0.85" filter="url(#soft)"/>
+      <path d="M214 280 h32 l-5 9 h-22 z" fill="#2B2B31"/>
+      <rect x="184" y="212" width="92" height="72" rx="30" fill="url(#red)"/>
+      <rect x="184" y="212" width="92" height="72" rx="30" fill="url(#sheen)" opacity="0.45"/>
+      <rect x="194" y="204" width="72" height="24" rx="12" fill="#C80C07"/>
+      <rect x="198" y="206" width="64" height="6" rx="3" fill="#FF6A5C" opacity="0.55"/>
+      <path d="M230 206 V 282" stroke="#16161A" stroke-width="4" stroke-linecap="round"/>
+      <rect id="zip" x="226.5" y="244" width="7" height="12" rx="2.5" fill="#D5D9DF"/>
+      <g id="hand-l"><ellipse cx="176" cy="244" rx="5" ry="7.5" transform="rotate(30 176 244)" fill="url(#silver)"/>
+      <ellipse cx="164" cy="248" rx="12.5" ry="14.5" fill="url(#silver)"/>
+      <ellipse cx="160" cy="243" rx="4" ry="3.5" fill="#FFFFFF" opacity="0.75"/></g>
+      <g id="hand-r"><ellipse cx="284" cy="236" rx="5" ry="7.5" transform="rotate(-30 284 236)" fill="url(#silver)"/>
+      <ellipse cx="296" cy="240" rx="12.5" ry="14.5" fill="url(#silver)"/>
+      <ellipse cx="292" cy="235" rx="4" ry="3.5" fill="#FFFFFF" opacity="0.75"/></g>
+      <g id="head">
+        <g fill="url(#hair)" stroke="#6B717B" stroke-opacity="0.6" stroke-linejoin="round">
+          <path d="M166 128 Q 146 106 124 92 Q 156 96 186 112 Z"/>
+          <path d="M182 114 Q 168 86 158 56 Q 190 78 206 106 Z"/>
+          <path d="M200 108 Q 204 72 214 40 Q 228 74 232 104 Z"/>
+          <path d="M224 104 Q 248 76 272 48 Q 264 82 254 108 Z"/>
+          <path d="M250 108 Q 278 90 312 80 Q 294 102 278 118 Z"/>
+          <path d="M274 122 Q 306 112 338 116 Q 314 126 292 138 Z"/>
+        </g>
+        <circle id="led" cx="214" cy="44" r="4" fill="#FF3B30" filter="url(#glow)"/>
+        <rect x="148" y="104" width="164" height="118" rx="40" fill="url(#silver)"/>
+        <rect x="148" y="104" width="164" height="118" rx="40" fill="url(#sheen)"/>
+        <rect x="148.5" y="104.5" width="163" height="117" rx="39.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.6"/>
+        <rect x="148" y="156" width="164" height="16" fill="#F01010"/>
+        <rect x="224" y="160" width="12" height="10" rx="3" fill="#2B2B31"/>
+        <circle cx="196" cy="166" r="30" fill="url(#lens)" stroke="#2B2B31" stroke-width="8"/>
+        <circle cx="264" cy="166" r="30" fill="url(#lens)" stroke="#2B2B31" stroke-width="8"/>
+        <g class="eye-move">
+          <rect class="eye-open" x="189" y="154" width="14" height="24" rx="7" fill="#FFFFFF" filter="url(#glow)"/>
+          <path class="eye-happy" d="M187 170 q 9 -13 18 0" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none" filter="url(#glow)"/>
+        </g>
+        <g class="eye-move">
+          <rect class="eye-open" x="257" y="154" width="14" height="24" rx="7" fill="#FFFFFF" filter="url(#glow)"/>
+          <path class="eye-happy" d="M255 170 q 9 -13 18 0" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none" filter="url(#glow)"/>
+        </g>
+        <path d="M178 152 a 22 22 0 0 1 18 -10" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M246 152 a 22 22 0 0 1 18 -10" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M221 204 q 9 7 18 0" stroke="#2B2B31" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <ellipse class="blush" cx="172" cy="204" rx="9" ry="4.5" fill="#FF4D4D" opacity="0.35"/>
+        <ellipse class="blush" cx="288" cy="204" rx="9" ry="4.5" fill="#FF4D4D" opacity="0.35"/>
+      </g>
+    </g></g>
+    <path class="heart" style="animation-name: heart0" d="M316 132 c -5 -6 -12 -2 -8 4 l 8 8 l 8 -8 c 4 -6 -3 -10 -8 -4 z" fill="#FF3B30"/>
+    <path class="heart" style="animation-name: heart1" d="M296 114 c -5 -6 -12 -2 -8 4 l 8 8 l 8 -8 c 4 -6 -3 -10 -8 -4 z" fill="#FF3B30"/>
+    <path class="heart" style="animation-name: heart2" d="M330 108 c -5 -6 -12 -2 -8 4 l 8 8 l 8 -8 c 4 -6 -3 -10 -8 -4 z" fill="#FF3B30"/>
   </g>
-  <text x="230" y="352" text-anchor="middle" class="mono" font-size="12" fill="#7D8590" letter-spacing="2">C-01 · CLICK TO PLAY</text>
+  
+  <clipPath id="clip0"><rect class="typ" style="animation-name: type0" x="344" y="30" width="312" height="40"/></clipPath>
+  <g class="say" style="animation-name: say0">
+    <rect x="330" y="30" width="340" height="40" rx="10" fill="#161B22" stroke="#30363D"/>
+    <path d="M346 69 L332 84 L362 69" fill="#161B22" stroke="#30363D" stroke-linejoin="round"/>
+    <rect x="347" y="67.5" width="14" height="3" fill="#161B22"/>
+    <text x="346" y="55" class="mono" font-size="14" fill="#E6EDF3" clip-path="url(#clip0)">hi! I'm C-01, Ifiok's build companion.</text>
+  </g>
+  <clipPath id="clip1"><rect class="typ" style="animation-name: type1" x="344" y="30" width="312" height="40"/></clipPath>
+  <g class="say" style="animation-name: say1">
+    <rect x="330" y="30" width="340" height="40" rx="10" fill="#161B22" stroke="#30363D"/>
+    <path d="M346 69 L332 84 L362 69" fill="#161B22" stroke="#30363D" stroke-linejoin="round"/>
+    <rect x="347" y="67.5" width="14" height="3" fill="#161B22"/>
+    <text x="346" y="55" class="mono" font-size="14" fill="#E6EDF3" clip-path="url(#clip1)">Ifiok ships web apps, AI agents &amp; n8n.</text>
+  </g>
+  <clipPath id="clip2"><rect class="typ" style="animation-name: type2" x="344" y="30" width="223" height="40"/></clipPath>
+  <g class="say" style="animation-name: say2">
+    <rect x="330" y="30" width="251" height="40" rx="10" fill="#161B22" stroke="#30363D"/>
+    <path d="M346 69 L332 84 L362 69" fill="#161B22" stroke="#30363D" stroke-linejoin="round"/>
+    <rect x="347" y="67.5" width="14" height="3" fill="#161B22"/>
+    <text x="346" y="55" class="mono" font-size="14" fill="#E6EDF3" clip-path="url(#clip2)">deploy done. zero downtime.</text>
+  </g>
+  <clipPath id="clip3"><rect class="typ" style="animation-name: type3" x="344" y="30" width="182" height="40"/></clipPath>
+  <g class="say" style="animation-name: say3">
+    <rect x="330" y="30" width="210" height="40" rx="10" fill="#161B22" stroke="#30363D"/>
+    <path d="M346 69 L332 84 L362 69" fill="#161B22" stroke="#30363D" stroke-linejoin="round"/>
+    <rect x="347" y="67.5" width="14" height="3" fill="#161B22"/>
+    <text x="346" y="55" class="mono" font-size="14" fill="#E6EDF3" clip-path="url(#clip3)">zipping up... shipped.</text>
+  </g>
+  <clipPath id="clip4"><rect class="typ" style="animation-name: type4" x="344" y="30" width="215" height="40"/></clipPath>
+  <g class="say" style="animation-name: say4">
+    <rect x="330" y="30" width="243" height="40" rx="10" fill="#161B22" stroke="#30363D"/>
+    <path d="M346 69 L332 84 L362 69" fill="#161B22" stroke="#30363D" stroke-linejoin="round"/>
+    <rect x="347" y="67.5" width="14" height="3" fill="#161B22"/>
+    <text x="346" y="55" class="mono" font-size="14" fill="#E6EDF3" clip-path="url(#clip4)">hehe. thanks for visiting!</text>
+  </g>
+  <clipPath id="clip5"><rect class="typ" style="animation-name: type5" x="344" y="30" width="296" height="40"/></clipPath>
+  <g class="say" style="animation-name: say5">
+    <rect x="330" y="30" width="324" height="40" rx="10" fill="#161B22" stroke="#30363D"/>
+    <path d="M346 69 L332 84 L362 69" fill="#161B22" stroke="#30363D" stroke-linejoin="round"/>
+    <rect x="347" y="67.5" width="14" height="3" fill="#161B22"/>
+    <text x="346" y="55" class="mono" font-size="14" fill="#E6EDF3" clip-path="url(#clip5)">psst: Ifiok is open to remote roles.</text>
+  </g>
 
-  <!-- text -->
-  <text x="440" y="84" class="mono" font-size="15" fill="#FF5A4F" letter-spacing="1">// unit online · building from 2078</text>
-  <text x="438" y="146" class="sans" font-size="54" font-weight="600" fill="#E6EDF3">Ifiok Columba</text>
-  <text x="440" y="186" class="sans" font-size="23" fill="#7D8590">Software &amp; AI automation engineer</text>
-
+  <text x="440" y="118" class="mono" font-size="15" fill="#FF5A4F" letter-spacing="1">// unit online · building from 2078</text>
+  <text x="438" y="180" class="sans" font-size="54" font-weight="600" fill="#E6EDF3">Ifiok Columba</text>
+  <text x="440" y="220" class="sans" font-size="23" fill="#7D8590">Software &amp; AI automation engineer</text>
   <g class="mono" font-size="16">
-    <text class="line l1" x="440" y="236" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> web apps · AI agents · n8n workflows · CI/CD</text>
-    <text class="line l2" x="440" y="264" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> rule #1: the model suggests, the code decides</text>
-    <text class="line l3" x="440" y="292" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> Nigeria · WAT (UTC+1)</text>
-    <text class="line l4" x="440" y="320" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> status: <tspan fill="#3FB950">open to remote roles &amp; freelance</tspan><tspan id="cursor" fill="#F01010"> ▍</tspan></text>
+    <text class="line l1" x="440" y="276" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> web apps · AI agents · n8n workflows · CI/CD</text>
+    <text class="line l2" x="440" y="306" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> the model suggests, the code decides</text>
+    <text class="line l3" x="440" y="336" fill="#E6EDF3"><tspan fill="#F01010">&gt;</tspan> Nigeria · <tspan fill="#3FB950">open to remote roles &amp; freelance</tspan><tspan id="cursor" fill="#F01010"> ▍</tspan></text>
   </g>
 </svg>
