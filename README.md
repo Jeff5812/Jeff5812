@@ -1,5 +1,5 @@
-<p align="center"><a href="https://jeff5812.github.io"><img src="./assets/banner.webp" width="100%" alt="A glowing AI core prints red towers above a city at night beneath “Hi, I’m Ifiok Columba” and “Building from 2078.”"></a></p>
-<p align="center"><a href="https://jeff5812.github.io">Explore the city and build a tower</a></p>
+<p align="center"><a href="https://jeff5812.github.io"><img src="./assets/banner.webp" width="100%" alt="A red city at night, with an AI core powering project towers and a radio mast nearby."></a></p>
+<p align="center"><a href="https://jeff5812.github.io">Explore the city on the live site</a></p>
 
 I’m a software and AI automation engineer in Nigeria, working remotely. I build web apps, AI agents, and n8n workflows for real businesses.
 
