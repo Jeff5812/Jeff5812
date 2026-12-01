@@ -1,4 +1,5 @@
-<p align="center"><img src="./assets/banner.svg" width="100%" alt="Hi, I’m Ifiok Columba. A cartoon of me in a red jacket on a hover board, waving."></p>
+<p align="center"><a href="https://jeff5812.github.io"><img src="./assets/banner.webp" width="100%" alt="A glowing AI core prints red towers above a city at night beneath “Hi, I’m Ifiok Columba” and “Building from 2078.”"></a></p>
+<p align="center"><a href="https://jeff5812.github.io">Explore the city and build a tower</a></p>
 
 I’m a software and AI automation engineer in Nigeria, working remotely. I build web apps, AI agents, and n8n workflows for real businesses.
 
