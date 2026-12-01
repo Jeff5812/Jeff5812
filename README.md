@@ -1,39 +1,29 @@
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="A chibi of me (spiky silver hair, round goggles, orange zip-up jacket) rides a hover board, waves and says hi next to: Ifiok Columba, software and AI automation engineer. Web apps, AI agents, n8n workflows and CI/CD. Nigeria. Open to remote roles and freelance.">
-</p>
+<img align="right" width="200" src="./assets/me.svg" alt="A cartoon of me on a hover board, waving">
 
-<p align="center">
-  <a href="https://ifiok-portfolio.vercel.app"><img src="./assets/btn-portfolio.svg" height="36" alt="Portfolio"></a>&nbsp;
-  <a href="https://x.com/rust_automates"><img src="./assets/btn-x.svg" height="36" alt="X: @rust_automates"></a>&nbsp;
-  <a href="https://www.upwork.com/freelancers/~01c94dc22db54d989f"><img src="./assets/btn-upwork.svg" height="36" alt="Upwork"></a>&nbsp;
-  <a href="mailto:wizicolumba@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email"></a>
-</p>
+### Hey, I'm Ifiok
 
-<br>
+I'm a software and AI automation engineer in Nigeria. Most of what I build comes from what's around me: businesses that run on WhatsApp, prices in naira, customers who chat in Pidgin, free-tier servers and internet that keeps dropping.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-builds.svg">
-  <img src="./assets/h-builds-light.svg" width="100%" alt="Selected builds">
-</picture>
+I trained as a nurse before tech. In 2026 I finished TechCrush's AI Automation program, and since then I've moved from n8n workflows to full products. I build them all the same way: the AI does the reading, and my code checks its work before anything happens.
 
-<p align="center">
-  <a href="https://chatreceipt.vercel.app"><img src="./assets/card-chat-receipt.svg" width="49%" alt="Chat Receipt: turns WhatsApp deal screenshots into a record of what was agreed, paid and still owed. Next.js, FastAPI, PostgreSQL, Gemini."></a>
-  <a href="https://mayor-edits.vercel.app"><img src="./assets/card-mayor-edits.svg" width="49%" alt="Mayor Edits: cinematic site for a video studio; the back office uploads films and writes their subtitles. Next.js, Supabase, Cloudflare R2, Workers AI."></a>
-  <a href="https://github.com/Jeff5812/ifiok-automation-demos/tree/main/meridian-scheduling-agent"><img src="./assets/card-meridian.svg" width="49%" alt="Meridian Scheduling Agent: an AI receptionist on Telegram that books and reschedules; the database decides what's allowed. n8n, MCP, Gemini, PostgreSQL."></a>
-  <a href="https://github.com/Jeff5812/ifiok-automation-demos/tree/main/loan-collection-system"><img src="./assets/card-loan-router.svg" width="49%" alt="Loan Collections Router: an AI reads each overdue account, code decides where it goes, a person gets the unclear ones. n8n, Gemini, PostgreSQL, WhatsApp."></a>
-  <a href="https://github.com/Jeff5812/Formflow"><img src="./assets/card-formflow.svg" width="49%" alt="Formflow: three-tier form builder shipped by CI/CD to AWS, with versioned images and a tested rollback. React, FastAPI, Docker, GitHub Actions."></a>
-  <a href="https://github.com/Onifaith22/QuickTill"><img src="./assets/card-quicktill.svg" width="49%" alt="QuickTill: point-of-sale app; I built its CI workflow and the blue-green deployment pipeline on Azure. GitHub Actions, Docker, Azure."></a>
-</p>
+Right now I'm on the CI/CD team for our capstone, and I'm open to remote roles and freelance work.
 
-<p align="center">
-  <sub>More: <a href="https://github.com/Jeff5812/ifiok-automation-demos">n8n workflows</a> · <a href="https://github.com/Jeff5812/linkedin-autoposter">linkedin-autoposter</a> · <a href="https://github.com/Jeff5812?tab=repositories">all repositories</a></sub>
-</p>
+### Things I've built
 
-<br>
+- [Chat Receipt](https://chatreceipt.vercel.app) turns screenshots of a WhatsApp deal, or a whole chat export, into a record of what was agreed, what was paid and what's still owed. ([code](https://github.com/Jeff5812/chatreceipt))
+- [Mayor Edits](https://mayor-edits.vercel.app) is the site for a video editing studio. The owner uploads films from a back office, and the subtitles get written and translated on their own. ([code](https://github.com/Jeff5812/mayor-edits))
+- [Meridian](https://github.com/Jeff5812/ifiok-automation-demos/tree/main/meridian-scheduling-agent) is a receptionist on Telegram that books, moves and cancels consultations. The database decides what's allowed, not the model.
+- [Loan collections router](https://github.com/Jeff5812/ifiok-automation-demos/tree/main/loan-collection-system) goes through a micro-lender's overdue accounts every day. The AI reads each one, code decides where it goes, and anything unclear lands with a person.
+- [Lab results follow-up](https://github.com/Jeff5812/ifiok-automation-demos/tree/main/clinic-lab-escalation-system) makes sure patients actually get their results. It sends timed reminders and brings in a community health worker when nobody confirms.
+- [Formflow](https://github.com/Jeff5812/Formflow) is a form builder (React, FastAPI, Postgres) deployed to AWS EC2 with a full CI/CD pipeline and a rollback I've actually tested.
+- [QuickTill](https://github.com/Onifaith22/QuickTill) is our capstone point-of-sale app. I wrote the CI workflow and the blue-green deployment on Azure.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack.svg">
-  <img src="./assets/h-stack-light.svg" width="100%" alt="Stack">
-</picture>
+More n8n work is in [ifiok-automation-demos](https://github.com/Jeff5812/ifiok-automation-demos).
 
-<img src="./assets/stack.svg" width="100%" alt="Stack. Build: TypeScript, Next.js, React, Python, FastAPI. Data: PostgreSQL, Supabase. Automate: n8n, MCP, Gemini, Claude. Ship: Docker, GitHub Actions, AWS, Azure, Vercel, Cloudflare.">
+### What I work with
+
+Python with FastAPI, TypeScript with Next.js, n8n, Postgres and Supabase, Gemini and Claude, Docker and GitHub Actions. I like databases that enforce their own rules and tests that check the AI before anyone relies on it.
+
+### Say hi
+
+Email is best: wizicolumba@gmail.com. I'm also [@rust_automates](https://x.com/rust_automates) on X and on [Upwork](https://www.upwork.com/freelancers/~01c94dc22db54d989f). My portfolio, with case studies for most of these, is at [ifiok-portfolio.vercel.app](https://ifiok-portfolio.vercel.app).
